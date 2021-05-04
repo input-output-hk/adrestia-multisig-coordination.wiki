@@ -1,4 +1,6 @@
 * [Home](./Home)
 * [Building from sources](./Building)
-* [Code Testing](./Testing)
+* Command Line instructions
+  * [Code Testing](./Testing)
+  * [Database](./Database)
 * [WebSockets Manual](./WebSockets)
