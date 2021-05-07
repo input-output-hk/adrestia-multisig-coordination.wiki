@@ -5,7 +5,7 @@
 - `docker`
 - `docker-compose`
 
-There must be a `.env` or `.env.test` file in the root directory with the following configs:
+There must be a `.env` and `.env.test` file in the root directory with the following configs:
 
 ```
 # App port
@@ -23,7 +23,7 @@ CRON_EXPRESSION="0 0 * * *" # Daily
 # Pruning Time for messages (in minutes)
 PRUNING_TIME=30
 # Sync DB
-ENABLE_SYNC="false"
+ENABLE_SYNC="true"
 ```
 
 ## Install packages from offline cache
