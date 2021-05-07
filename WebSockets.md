@@ -23,15 +23,15 @@ To subscribe to MCS notifications you should emit a `subscribe` event with a cha
 
 > client.emit('subscribe', {"channelId": 'CE57D8BC990447C7EC35557040756DB2A9FF7CDAB53911F3C7995BC6BF3572CDA8C94FA53789E523A680DE9921C067F6717E79426DF467185FC7A6DBEC4B2D57'})
 
-You will receive a response `subscribe` event with subscription confirmation and corresponding events like `message` for new messages, so you should listen to those events:
+You will receive a response `subscribe` event with subscription confirmation and corresponding events like `new_message` for new messages, so you should listen to those events:
 
 > client.on('subscribe', (event) => {...})
 
 - `subscribe` response will include a confirmation message
 
-> client.on('message', (event) => {...})
+> client.on('new_message', (event) => {...})
 
-- `message` events will include the message content
+- `new_message` events will include the message content
 
 ## WebSockets Client
 
