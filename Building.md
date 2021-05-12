@@ -34,9 +34,9 @@ The offline cache enables reproducible builds.
 yarn --offline
 ```
 
-### Configure MCS Spec Types
+### Configure MCS Spec Types (optional)
 
-[MCS OpenAPI](./src/server/openApi.json) file is used to generate Typescript types to be used in the app.
+[MCS OpenAPI](./src/server/openApi.json) file is used to generate Typescript types to be used in the app. If you have modified such specs, run this command to generate the corresponding typescript types.
 
 ```
 yarn generate-types
