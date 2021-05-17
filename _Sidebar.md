@@ -4,3 +4,4 @@
   * [Code Testing](./Testing)
   * [Database](./Database)
 * [WebSockets Manual](./WebSockets)
+* [Notes about the architecture](./Notes-about-the-architecture)
